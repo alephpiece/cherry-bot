@@ -17,9 +17,9 @@
     "test": "vitest"
   },
   "dependencies": {
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^5.2.2",
     "openai": "^4.96.0",
-    "probot": "^13.0.1"
+    "probot": "^14.3.2"
   },
   "devDependencies": {
     "@types/js-yaml": "^4.0.9",
